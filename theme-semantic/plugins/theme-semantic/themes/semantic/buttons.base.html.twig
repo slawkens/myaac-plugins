@@ -7,4 +7,4 @@
 	{% endif %}
 {% endif %}
 
-<input class="ui button {{ class }}" type="submit" name="{{ button_name }}" value="{{ button_name }}" />
+<input type="{% if noSubmit is not defined %}submit{% else %}button{% endif %}" class="ui button {{ class }}" name="{{ button_name }}" value="{{ button_name }}" />

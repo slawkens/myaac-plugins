@@ -1,3 +1,6 @@
+[3.2.4 - 02.12.2026]
+	* Support for noSubmit in the buttons.base.html.twig
+
 [3.2.3 - 30.01.2026]
 	* Fix account/manage link in the success.html.twig (missing csrf token)
 
