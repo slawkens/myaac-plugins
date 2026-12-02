@@ -1,2 +1,5 @@
+[1.0.1 - 02.12.2026]
+	* Add schema import on install finish hook
+
 [1.0 - 26.09.2026]
 	* first release
