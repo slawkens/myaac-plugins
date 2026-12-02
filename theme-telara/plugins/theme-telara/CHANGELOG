@@ -1,3 +1,6 @@
+[2.0.2 - 02.12.2026]
+	* Support for noSubmit in the buttons.base.html.twig
+
 [2.0.1 - 31.01.2026]
 	* Login widget:
 		* Support for Google ReCaptcha
