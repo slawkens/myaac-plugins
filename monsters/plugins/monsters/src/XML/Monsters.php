@@ -129,15 +129,7 @@ class Monsters extends Base {
 				if (isset($item['name'])) {
 					if(isset($itemsByName[$item['name']])) {
 						$item['id'] = $itemsByName[$item['name']];
-					}
-				}
-
-				if(!\Validator::number($item['id'])) {
-					if(isset($itemsByName[$item['id']])) {
-						$item['id'] = $itemsByName[$item['id']];
-					}
-					else {
-						unset($item['id']);
+						unset($item['name']);
 					}
 				}
 			}

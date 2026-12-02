@@ -1,7 +1,7 @@
 {
 	"name": "Monsters",
 	"description": "Support for Monsters (XML & Lua).",
-	"version": "1.0.1",
+	"version": "1.0.2",
 	"type": "page",
 	"license": "GPLv3",
 	"author": "slawkens",
@@ -22,6 +22,10 @@
 		{
 			"type": "HOOK_ADMIN_SERVER_DATA_RELOAD",
 			"file": "plugins/monsters/hooks/admin-server-data-reload.php"
+		},
+		{
+			"type": "HOOK_INSTALL_FINISH_END",
+			"file": "plugins/monsters/hooks/install-finish.php"
 		}
 	],
 	"install": "plugins/monsters/install.php",

@@ -1,3 +1,7 @@
+[1.0.2 - 2.12.2026]
+	* Case-insensitive items loot loading by name
+	* Add schema import on install finish hook
+
 [1.0.1 - 18.10.2026]
 	* Added readme + this changelog
 
