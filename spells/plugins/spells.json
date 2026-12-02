@@ -1,7 +1,7 @@
 {
 	"name": "Spells",
 	"description": "Support for Spells (XML & Lua).",
-	"version": "1.0",
+	"version": "1.0.1",
 	"type": "page",
 	"license": "GPLv3",
 	"author": "slawkens",
@@ -22,6 +22,10 @@
 		{
 			"type": "HOOK_ADMIN_SERVER_DATA_RELOAD",
 			"file": "plugins/spells/hooks/admin-server-data-reload.php"
+		},
+		{
+			"type": "HOOK_INSTALL_FINISH_END",
+			"file": "plugins/spells/hooks/install-finish.php"
 		}
 	],
 	"install": "plugins/spells/install.php",
